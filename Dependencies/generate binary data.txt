@@ -1,0 +1,2 @@
+time dd if=/dev/urandom of=CH2/PRSS_CH2_003.RAW bs=1 count=256000000
+
